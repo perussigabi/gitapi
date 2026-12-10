@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>GitHub Profile</h1>
+            <p>Encontre informações sobre usuários do GitHub</p>
+        </header>
+
+        <section class="pesquisa">
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Digite o nome do usuário..."
+            >
+
+            <button onclick="buscarUsuario()">Pesquisar</button>
+            <button class="limpar" onclick="limparPesquisa()">Limpar</button>
+        </section>
+
+        <p id="mensagem"></p>
+
+        <section id="resultado" class="resultado">
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
