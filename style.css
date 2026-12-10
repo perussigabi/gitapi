@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #ff58ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #8b949e;
+}
+
+.pesquisa {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    background: #161b22;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #fc809f;
+}
+
+button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #b3326e;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.limpar {
+    background: #30363d;
+}
+
+.resultado {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 20px;
+    display: none;
+    text-align: center;
+}
+
+.resultado img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #ff58cd;
+    margin-bottom: 15px;
+}
+
+.resultado h2 {
+    margin-bottom: 8px;
+}
+
+.login {
+    color: #fd71a7;
+    margin-bottom: 15px;
+}
+
+.bio {
+    color: #c9d1d9;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.informacoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.info {
+    background: #21262d;
+    padding: 18px 8px;
+    border-radius: 10px;
+}
+
+.info strong {
+    display: block;
+    color: #ff58cd;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.detalhes {
+    color: #8b949e;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.link {
+    display: inline-block;
+    background: #862341;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+#mensagem {
+    color: #f85149;
+    margin: 15px;
+}
+
+@media (max-width: 600px) {
+    .pesquisa {
+        flex-direction: column;
+    }
+
+    .informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
